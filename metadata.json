@@ -1,0 +1,7 @@
+{
+  "name": "Blizzard AI Solutions",
+  "description": "A voice-driven AI receptionist for a pressure washing business capable of providing estimates and booking appointments in real-time.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
